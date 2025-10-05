@@ -1,0 +1,28 @@
+/* External CSS file */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+header, footer {
+    background-color: #004080;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+nav ul {
+    list-style-type: none;
+    background-color: #e6f2ff;
+    padding: 10px;
+}
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #004080;
+    font-weight: bold;
+}
